@@ -2,7 +2,7 @@ This service is a Spring Boot-based backend for managing user(s) and their respe
 
 ## **Tech Stack**
 - **Backend:** Spring Boot 3 (Java)
-- **Database:** H2 (for development), PostgreSQL (for production)
+- **Database:** PostgreSQL 17 (for production)
 - **Authentication:** Basic HTTP Authentication
 - **Documentation:** GitHub Wiki
 - **Diagramming:** Mermaid.js (UML, C4 diagrams)
