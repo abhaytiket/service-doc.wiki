@@ -1,0 +1,1 @@
+This service is a Spring Boot-based backend for managing user(s) and their respective department(s) data with CRUD operations. It supports basic HTTP authentication and follows RESTful principles.
